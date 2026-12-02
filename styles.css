@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f3f7;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* CABECERA */
+
+header {
+    background: #101827;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #ff354d;
+}
+
+header p {
+    font-size: 18px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 8px 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff354d;
+}
+
+/* PORTADA */
+
+.portada {
+    min-height: 450px;
+    background:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&q=80");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.portada h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.portada p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.boton {
+    background: #ff354d;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background: #c90024;
+}
+
+/* SECCIONES */
+
+main section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+main section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.descripcion {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* EQUIPOS */
+
+.contenedor-equipos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.equipo {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+    transition: .3s;
+}
+
+.equipo:hover {
+    transform: translateY(-8px);
+}
+
+.equipo img {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+}
+
+.equipo h3 {
+    color: #e52643;
+    margin: 15px 0;
+}
+
+/* CLASIFICACIÓN */
+
+.clasificacion {
+    background: white;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 500px;
+    background: white;
+}
+
+th {
+    background: #101827;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #eee;
+}
+
+.europa {
+    background: #d8f4df;
+}
+
+.descenso {
+    background: #ffdada;
+}
+
+.leyenda {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin: 20px;
+    font-weight: bold;
+}
+
+.zona-europa {
+    color: #16803b;
+}
+
+.zona-descenso {
+    color: #d00000;
+}
+
+/* EUROPA Y DESCENSOS */
+
+.europa-info {
+    background: #e7f5ea;
+}
+
+.descenso-info {
+    background: #fff0f0;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.tarjetas article {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.tarjetas h3 {
+    margin-bottom: 15px;
+    color: #e52643;
+}
+
+.nota {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* HISTORIA */
+
+.historia {
+    background: #101827;
+    color: white;
+}
+
+.historia h2 {
+    color: #ff354d;
+}
+
+.historia p {
+    max-width: 850px;
+    margin: 15px auto;
+    font-size: 17px;
+}
+
+/* INTRODUCCIÓN Y CURIOSIDADES */
+
+.introduccion p {
+    max-width: 850px;
+    margin: 15px auto;
+}
+
+.curiosidades {
+    background: #f8f8f8;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background: #101827;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+footer h2 {
+    color: #ff354d;
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* MÓVILES */
+
+@media (max-width: 850px) {
+    .contenedor-equipos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 29px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .portada h2 {
+        font-size: 32px;
+    }
+
+    .contenedor-equipos,
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    main section {
+        padding: 45px 5%;
+    }
+
+    .leyenda {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
